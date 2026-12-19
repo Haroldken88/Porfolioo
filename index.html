@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harold Khein C. Balabat | BSIT Student &amp; Aspiring Web Developer</title>
+  <meta name="description" content="Portfolio of Harold Khein C. Balabat, a 4th-year BS Information Technology student and aspiring web developer from Manolo Fortich, Bukidnon.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Harold<span>.</span>B</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation"><i class="bi bi-list"></i></button>
+    <div class="collapse navbar-collapse" id="navLinks">
+      <ul class="navbar-nav ms-auto gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header id="home" class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7 order-2 order-lg-1">
+        <p class="hero-hello"><i class="bi bi-geo-alt-fill"></i> Manolo Fortich, Bukidnon</p>
+        <h1>Harold Khein C. Balabat</h1>
+        <p class="hero-title">BS Information Technology Student | Aspiring Web Developer</p>
+        <p class="hero-text">I'm a 4th-year IT student who builds web applications with Laravel, PHP, and JavaScript. I'm learning something new with every project and looking for opportunities to grow as a developer.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#projects" class="btn btn-accent btn-lg">View My Projects</a>
+          <a href="#contact" class="btn btn-outline-light btn-lg">Contact Me</a>
+        </div>
+      </div>
+      <div class="col-lg-5 order-1 order-lg-2 text-center">
+        <div class="avatar"><img src="images/profile.jpg" alt="Profile photo of Harold Khein C. Balabat" width="320" height="320"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="section">
+  <div class="container">
+    <div class="row justify-content-center"><div class="col-lg-8">
+      <h2>About Me</h2>
+      <p>I'm a 4th-year Bachelor of Science in Information Technology student at Northern Bukidnon State College. I enjoy learning how technology works, writing code, and turning ideas into web applications people can use.</p>
+      <p>My capstone, GeoGas ManFort, is a fuel price monitoring system for my hometown, built with Laravel and Leaflet maps. Along the way I've also been exploring cybersecurity, networking, cloud tools, and AI through workshops and seminars.</p>
+      <p>I'm still developing my skills, and I'm eager to learn from real projects and from the people I work with.</p>
+    </div></div>
+  </div>
+</section>
+
+<section id="education" class="section alt">
+  <div class="container">
+    <h2>Education</h2>
+    <div class="row g-4 mt-1">
+      <div class="col-md-4"><div class="card-x h-100"><i class="bi bi-mortarboard icon"></i><h3>Bachelor of Science in Information Technology</h3><p class="muted mb-1">Northern Bukidnon State College</p><p class="muted mb-0">Manolo Fortich, Bukidnon<br>4th Year (Current)</p></div></div>
+      <div class="col-md-4"><div class="card-x h-100"><i class="bi bi-backpack icon"></i><h3>Secondary Education</h3><p class="muted mb-0">Manolo Fortich National High School</p></div></div>
+      <div class="col-md-4"><div class="card-x h-100"><i class="bi bi-book icon"></i><h3>Primary Education</h3><p class="muted mb-0">Manolo Fortich Central Elementary School</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <div class="container">
+    <h2>Technical Skills</h2>
+    <p class="muted lead-sm">Skills I use in my coursework and projects. The bars show where I currently stand, and I'm still growing in each one.</p>
+    <div class="row g-4" id="skillsGrid"></div>
+  </div>
+</section>
+
+<section id="projects" class="section alt">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="row g-4 mt-1">
+      <div class="col-md-6 col-lg-4"><article class="project h-100">
+        <img src="images/projects/geogas-manfort.svg" alt="GeoGas ManFort screenshot placeholder">
+        <div class="p-body">
+          <h3>GeoGas ManFort</h3>
+          <p>A web-based fuel price monitoring and geospatial analysis system for Manolo Fortich, Bukidnon. It helps consumers monitor and compare fuel prices, with interactive maps, station information, and geospatial visualization.</p>
+          <div class="tags"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Leaflet</span></div>
+          <a href="https://github.com/YOUR-GITHUB-USERNAME/geogas-manfort" class="btn btn-sm btn-outline-accent" target="_blank" rel="noopener"><i class="bi bi-github"></i> Source code</a>
+        </div>
+      </article></div>
+      <div class="col-md-6 col-lg-4"><article class="project h-100">
+        <img src="images/projects/contact-management.svg" alt="Contact Management System screenshot placeholder">
+        <div class="p-body">
+          <h3>Contact Management System</h3>
+          <p>A Java application for managing contact information. Users can add, edit, delete, search, and sort contacts.</p>
+          <div class="tags"><span>Java</span></div>
+          <a href="https://github.com/YOUR-GITHUB-USERNAME/contact-management-system" class="btn btn-sm btn-outline-accent" target="_blank" rel="noopener"><i class="bi bi-github"></i> Source code</a>
+        </div>
+      </article></div>
+      <div class="col-md-6 col-lg-4"><article class="project h-100">
+        <img src="images/projects/portfolio.svg" alt="Personal portfolio screenshot placeholder">
+        <div class="p-body">
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive website showcasing my background, skills, projects, and accomplishments.</p>
+          <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span></div>
+          <a href="https://github.com/YOUR-GITHUB-USERNAME/portfolio" class="btn btn-sm btn-outline-accent" target="_blank" rel="noopener"><i class="bi bi-github"></i> Source code</a>
+        </div>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications" class="section">
+  <div class="container">
+    <h2>Certifications, Trainings &amp; Seminars</h2>
+    <div class="row g-4 mt-1" id="certGrid"></div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="container">
+    <div class="row justify-content-center"><div class="col-lg-7 text-center">
+      <h2>Contact</h2>
+      <p class="contact-text">Want to talk about a project or an opportunity? Send me an email and I'll get back to you.</p>
+      <a href="mailto:harkenbalabat@gmail.com" class="btn btn-accent btn-lg mb-4"><i class="bi bi-envelope"></i> harkenbalabat@gmail.com</a>
+      <p class="contact-text mb-2"><i class="bi bi-telephone"></i> <a href="tel:+639559552561" class="contact-link">0955 955 2561</a></p>
+      <p class="contact-text mb-4"><i class="bi bi-geo-alt"></i> Manolo Fortich, Bukidnon, Philippines</p>
+      <div class="social">
+        <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://www.facebook.com/YOUR-FACEBOOK-USERNAME" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="mailto:harkenbalabat@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+    <span>&copy; <span id="year">2026</span> Harold Khein C. Balabat. All rights reserved.</span>
+    <div class="social small-social">
+      <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://www.facebook.com/YOUR-FACEBOOK-USERNAME" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+    </div>
+  </div>
+</footer>
+
+<div class="modal fade" id="certModal" tabindex="-1" aria-labelledby="certModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h3 class="modal-title fs-6" id="certModalTitle"></h3><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body p-2"><img id="certModalImg" class="img-fluid rounded" alt="Certificate of participation"></div>
+    </div>
+  </div>
+</div>
+
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
